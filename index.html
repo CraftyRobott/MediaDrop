@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="MediaDrop — a clean, simple media link downloader.">
+  <title>MediaDrop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="mark"><i></i><i></i><i></i></span><span>Media<span class="accent">Drop</span></span></a>
+      <div class="top-actions"><span class="live-dot"></span><span class="ready">READY</span><button id="theme" class="theme" aria-label="Toggle theme">◐</button></div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span></span> YOUR MEDIA, YOUR DEVICE</div>
+        <h1>Drop a link.<br><em>Keep the media.</em></h1>
+        <p class="intro">A straightforward place to save media from supported links.<br class="desktop"> No account. No clutter. Just your download.</p>
+        <section class="panel" aria-label="Media downloader">
+          <label for="url">PASTE A MEDIA LINK</label>
+          <div class="url-row"><b aria-hidden="true">↗</b><input id="url" type="url" placeholder="https://…" autocomplete="url" spellcheck="false"><button id="paste" type="button">Paste</button></div>
+          <button id="analyze" class="primary" type="button"><span>Analyze link</span><strong>→</strong></button>
+          <p class="privacy">⌑ Links are only processed when you submit them.</p>
+        </section>
+        <section id="result" class="result hidden" aria-live="polite">
+          <div class="result-head"><div><div class="eyebrow">LINK ANALYSIS</div><h2 id="result-title">Link detected</h2></div><span id="source" class="pill">DIRECT</span></div>
+          <p id="message"></p><div id="actions" class="actions"></div>
+        </section>
+        <div id="notice" class="notice hidden" role="status"></div>
+      </section>
+      <section class="supported">
+        <div class="section-head"><span>SUPPORTED SOURCES</span><i></i><small>INITIAL TARGETS</small></div>
+        <div class="sources">
+          <div class="source-card"><b class="reddit">r</b><strong>Reddit</strong><small>Video & images</small></div>
+          <div class="source-card"><b class="tiktok">♪</b><strong>TikTok</strong><small>Video & slideshows</small></div>
+          <div class="source-card"><b class="instagram">◎</b><strong>Instagram</strong><small>Reels, posts & images</small></div>
+          <div class="source-card"><b class="xbrand">𝕏</b><strong>X / Twitter</strong><small>Video & images</small></div>
+          <div class="source-card"><b class="direct">↗</b><strong>Direct links</strong><small>Hosted media files</small></div>
+        </div>
+      </section>
+    </main>
+    <footer><strong>MEDIADROP <span>·</span> OPEN SOURCE PROJECT</strong><small>Only save content you own or have permission to download.</small></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
